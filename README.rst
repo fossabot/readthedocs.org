@@ -45,6 +45,8 @@ Quickstart for GitHub hosted projects
 By the end of this quickstart, you will have a new project automatically updated when you push to GitHub.
 
 #. Create an account on `Read the Docs`_ by signing up with GitHub.
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Freadthedocs.org.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Freadthedocs.org?ref=badge_shield)
+
 
 #. When prompted on GitHub, give access to your account.
 
@@ -78,3 +80,7 @@ License
 `MIT`_ © 2025 Read the Docs, Inc. & contributors
 
 .. _MIT: LICENSE
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Freadthedocs.org.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Freadthedocs.org?ref=badge_large)
